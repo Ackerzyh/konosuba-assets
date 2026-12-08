@@ -1,0 +1,240 @@
+{
+  "version": "v8-core10",
+  "specs": {
+    "poster": {
+      "width": 720,
+      "height": 960,
+      "format": "webp"
+    },
+    "mobileBanner": {
+      "width": 960,
+      "height": 540,
+      "format": "webp"
+    },
+    "avatar": {
+      "width": 256,
+      "height": 256,
+      "format": "webp"
+    }
+  },
+  "characters": {
+    "megumin": {
+      "slug": "megumin",
+      "cnName": "惠惠",
+      "enName": "MEGUMIN",
+      "poster": "posters/megumin.webp",
+      "mobileBanner": "banners/megumin.webp",
+      "avatar": "avatars/megumin.webp",
+      "fadeColor": "#fefaf8",
+      "desktopFadeColor": "#f8edee",
+      "mobileFadeColor": "#fefaf8",
+      "bytes": {
+        "poster": 112906,
+        "mobileBanner": 85366,
+        "avatar": 23288
+      },
+      "quality": {
+        "poster": 76,
+        "mobileBanner": 78,
+        "avatar": 85
+      }
+    },
+    "aqua": {
+      "slug": "aqua",
+      "cnName": "阿库娅",
+      "enName": "AQUA",
+      "poster": "posters/aqua.webp",
+      "mobileBanner": "banners/aqua.webp",
+      "avatar": "avatars/aqua.webp",
+      "fadeColor": "#fdfaf3",
+      "desktopFadeColor": "#fdfaf1",
+      "mobileFadeColor": "#fdfaf3",
+      "bytes": {
+        "poster": 112906,
+        "mobileBanner": 88980,
+        "avatar": 21834
+      },
+      "quality": {
+        "poster": 76,
+        "mobileBanner": 81,
+        "avatar": 85
+      }
+    },
+    "darkness": {
+      "slug": "darkness",
+      "cnName": "达克妮丝",
+      "enName": "DARKNESS",
+      "poster": "posters/darkness.webp",
+      "mobileBanner": "banners/darkness.webp",
+      "avatar": "avatars/darkness.webp",
+      "fadeColor": "#faf4ee",
+      "desktopFadeColor": "#f9f4f4",
+      "mobileFadeColor": "#faf4ee",
+      "bytes": {
+        "poster": 119270,
+        "mobileBanner": 89238,
+        "avatar": 20502
+      },
+      "quality": {
+        "poster": 76,
+        "mobileBanner": 84,
+        "avatar": 85
+      }
+    },
+    "kazuma": {
+      "slug": "kazuma",
+      "cnName": "佐藤和真",
+      "enName": "KAZUMA",
+      "poster": "posters/kazuma.webp",
+      "mobileBanner": "banners/kazuma.webp",
+      "avatar": "avatars/kazuma.webp",
+      "fadeColor": "#eefbf4",
+      "desktopFadeColor": "#f9faf9",
+      "mobileFadeColor": "#eefbf4",
+      "bytes": {
+        "poster": 108798,
+        "mobileBanner": 81918,
+        "avatar": 18912
+      },
+      "quality": {
+        "poster": 76,
+        "mobileBanner": 81,
+        "avatar": 85
+      }
+    },
+    "chris": {
+      "slug": "chris",
+      "cnName": "克莉丝",
+      "enName": "CHRIS",
+      "poster": "posters/chris.webp",
+      "mobileBanner": "banners/chris.webp",
+      "avatar": "avatars/chris.webp",
+      "fadeColor": "#f0f4f8",
+      "desktopFadeColor": "#e8eef6",
+      "mobileFadeColor": "#f0f4f8",
+      "bytes": {
+        "poster": 104706,
+        "mobileBanner": 86152,
+        "avatar": 15844
+      },
+      "quality": {
+        "poster": 78,
+        "mobileBanner": 84,
+        "avatar": 85
+      }
+    },
+    "yunyun": {
+      "slug": "yunyun",
+      "cnName": "芸芸",
+      "enName": "YUNYUN",
+      "poster": "posters/yunyun.webp",
+      "mobileBanner": "banners/yunyun.webp",
+      "avatar": "avatars/yunyun.webp",
+      "fadeColor": "#fcf5fa",
+      "desktopFadeColor": "#f9fbfc",
+      "mobileFadeColor": "#fcf5fa",
+      "bytes": {
+        "poster": 112602,
+        "mobileBanner": 85652,
+        "avatar": 17296
+      },
+      "quality": {
+        "poster": 76,
+        "mobileBanner": 84,
+        "avatar": 85
+      }
+    },
+    "wiz": {
+      "slug": "wiz",
+      "cnName": "维兹",
+      "enName": "WIZ",
+      "poster": "posters/wiz.webp",
+      "mobileBanner": "banners/wiz.webp",
+      "avatar": "avatars/wiz.webp",
+      "fadeColor": "#f8f4ff",
+      "desktopFadeColor": "#fdf2fe",
+      "mobileFadeColor": "#f8f4ff",
+      "bytes": {
+        "poster": 109288,
+        "mobileBanner": 84096,
+        "avatar": 18346
+      },
+      "quality": {
+        "poster": 76,
+        "mobileBanner": 81,
+        "avatar": 85
+      }
+    },
+    "vanir": {
+      "slug": "vanir",
+      "cnName": "巴尼尔",
+      "enName": "VANIR",
+      "poster": "posters/vanir.webp",
+      "mobileBanner": "banners/vanir.webp",
+      "avatar": "avatars/vanir.webp",
+      "fadeColor": "#fdf8f5",
+      "desktopFadeColor": "#fcf2ef",
+      "mobileFadeColor": "#fdf8f5",
+      "bytes": {
+        "poster": 127048,
+        "mobileBanner": 82410,
+        "avatar": 23270
+      },
+      "quality": {
+        "poster": 76,
+        "mobileBanner": 78,
+        "avatar": 85
+      }
+    },
+    "iris": {
+      "slug": "iris",
+      "cnName": "爱丽丝",
+      "enName": "IRIS",
+      "poster": "posters/iris.webp",
+      "mobileBanner": "banners/iris.webp",
+      "avatar": "avatars/iris.webp",
+      "fadeColor": "#eef5fd",
+      "desktopFadeColor": "#dfeefb",
+      "mobileFadeColor": "#eef5fd",
+      "bytes": {
+        "poster": 112372,
+        "mobileBanner": 91622,
+        "avatar": 19096
+      },
+      "quality": {
+        "poster": 78,
+        "mobileBanner": 84,
+        "avatar": 85
+      }
+    },
+    "luna": {
+      "slug": "luna",
+      "cnName": "露娜",
+      "enName": "LUNA",
+      "poster": "posters/luna.webp",
+      "mobileBanner": "banners/luna.webp",
+      "avatar": "avatars/luna.webp",
+      "fadeColor": "#faf4f6",
+      "desktopFadeColor": "#fafafa",
+      "mobileFadeColor": "#faf4f6",
+      "bytes": {
+        "poster": 105804,
+        "mobileBanner": 81042,
+        "avatar": 19288
+      },
+      "quality": {
+        "poster": 76,
+        "mobileBanner": 84,
+        "avatar": 85
+      }
+    }
+  },
+  "totals": {
+    "count": 10,
+    "postersKB": 1099.3,
+    "bannersKB": 836.4,
+    "avatarsKB": 193.0,
+    "allKB": 2128.8,
+    "allMB": 2.08
+  }
+}
