@@ -1,14 +1,14 @@
 {
-  "version": "v8-core10",
+  "version": "v8-core11-hd-eris",
   "specs": {
     "poster": {
-      "width": 720,
-      "height": 960,
+      "width": 1952,
+      "height": 2592,
       "format": "webp"
     },
     "mobileBanner": {
-      "width": 960,
-      "height": 540,
+      "width": 2304,
+      "height": 1296,
       "format": "webp"
     },
     "avatar": {
@@ -29,13 +29,13 @@
       "desktopFadeColor": "#f8edee",
       "mobileFadeColor": "#fefaf8",
       "bytes": {
-        "poster": 112906,
-        "mobileBanner": 85366,
+        "poster": 1443292,
+        "mobileBanner": 816902,
         "avatar": 23288
       },
       "quality": {
-        "poster": 76,
-        "mobileBanner": 78,
+        "poster": 94,
+        "mobileBanner": 94,
         "avatar": 85
       }
     },
@@ -50,13 +50,13 @@
       "desktopFadeColor": "#fdfaf1",
       "mobileFadeColor": "#fdfaf3",
       "bytes": {
-        "poster": 112906,
-        "mobileBanner": 88980,
+        "poster": 1464454,
+        "mobileBanner": 798406,
         "avatar": 21834
       },
       "quality": {
-        "poster": 76,
-        "mobileBanner": 81,
+        "poster": 94,
+        "mobileBanner": 94,
         "avatar": 85
       }
     },
@@ -71,13 +71,13 @@
       "desktopFadeColor": "#f9f4f4",
       "mobileFadeColor": "#faf4ee",
       "bytes": {
-        "poster": 119270,
-        "mobileBanner": 89238,
+        "poster": 1424986,
+        "mobileBanner": 626808,
         "avatar": 20502
       },
       "quality": {
-        "poster": 76,
-        "mobileBanner": 84,
+        "poster": 94,
+        "mobileBanner": 94,
         "avatar": 85
       }
     },
@@ -92,13 +92,13 @@
       "desktopFadeColor": "#f9faf9",
       "mobileFadeColor": "#eefbf4",
       "bytes": {
-        "poster": 108798,
-        "mobileBanner": 81918,
+        "poster": 1474010,
+        "mobileBanner": 663618,
         "avatar": 18912
       },
       "quality": {
-        "poster": 76,
-        "mobileBanner": 81,
+        "poster": 94,
+        "mobileBanner": 94,
         "avatar": 85
       }
     },
@@ -113,13 +113,13 @@
       "desktopFadeColor": "#e8eef6",
       "mobileFadeColor": "#f0f4f8",
       "bytes": {
-        "poster": 104706,
-        "mobileBanner": 86152,
+        "poster": 1539724,
+        "mobileBanner": 704958,
         "avatar": 15844
       },
       "quality": {
-        "poster": 78,
-        "mobileBanner": 84,
+        "poster": 94,
+        "mobileBanner": 94,
         "avatar": 85
       }
     },
@@ -134,13 +134,13 @@
       "desktopFadeColor": "#f9fbfc",
       "mobileFadeColor": "#fcf5fa",
       "bytes": {
-        "poster": 112602,
-        "mobileBanner": 85652,
+        "poster": 1637106,
+        "mobileBanner": 640664,
         "avatar": 17296
       },
       "quality": {
-        "poster": 76,
-        "mobileBanner": 84,
+        "poster": 94,
+        "mobileBanner": 94,
         "avatar": 85
       }
     },
@@ -155,13 +155,13 @@
       "desktopFadeColor": "#fdf2fe",
       "mobileFadeColor": "#f8f4ff",
       "bytes": {
-        "poster": 109288,
-        "mobileBanner": 84096,
+        "poster": 1513324,
+        "mobileBanner": 690128,
         "avatar": 18346
       },
       "quality": {
-        "poster": 76,
-        "mobileBanner": 81,
+        "poster": 94,
+        "mobileBanner": 94,
         "avatar": 85
       }
     },
@@ -176,13 +176,13 @@
       "desktopFadeColor": "#fcf2ef",
       "mobileFadeColor": "#fdf8f5",
       "bytes": {
-        "poster": 127048,
-        "mobileBanner": 82410,
+        "poster": 1506284,
+        "mobileBanner": 802110,
         "avatar": 23270
       },
       "quality": {
-        "poster": 76,
-        "mobileBanner": 78,
+        "poster": 94,
+        "mobileBanner": 94,
         "avatar": 85
       }
     },
@@ -197,13 +197,13 @@
       "desktopFadeColor": "#dfeefb",
       "mobileFadeColor": "#eef5fd",
       "bytes": {
-        "poster": 112372,
-        "mobileBanner": 91622,
+        "poster": 1439298,
+        "mobileBanner": 779888,
         "avatar": 19096
       },
       "quality": {
-        "poster": 78,
-        "mobileBanner": 84,
+        "poster": 94,
+        "mobileBanner": 94,
         "avatar": 85
       }
     },
@@ -218,23 +218,52 @@
       "desktopFadeColor": "#fafafa",
       "mobileFadeColor": "#faf4f6",
       "bytes": {
-        "poster": 105804,
-        "mobileBanner": 81042,
+        "poster": 1444604,
+        "mobileBanner": 662430,
         "avatar": 19288
       },
       "quality": {
-        "poster": 76,
-        "mobileBanner": 84,
+        "poster": 94,
+        "mobileBanner": 94,
         "avatar": 85
+      }
+    },
+    "eris": {
+      "slug": "eris",
+      "cnName": "厄里斯",
+      "enName": "ERIS",
+      "poster": "posters/eris.webp",
+      "mobileBanner": "banners/eris.webp",
+      "avatar": "avatars/eris.webp",
+      "fadeColor": "#f2f5fb",
+      "desktopFadeColor": "#eef2fa",
+      "mobileFadeColor": "#f2f5fb",
+      "bytes": {
+        "poster": 915954,
+        "mobileBanner": 454578,
+        "avatar": 18958
+      },
+      "quality": {
+        "poster": 84,
+        "mobileBanner": 84
       }
     }
   },
   "totals": {
-    "count": 10,
-    "postersKB": 1099.3,
-    "bannersKB": 836.4,
-    "avatarsKB": 193.0,
-    "allKB": 2128.8,
-    "allMB": 2.08
+    "count": 11,
+    "postersKB": 15432.7,
+    "bannersKB": 7461.4,
+    "avatarsKB": 211.6,
+    "allKB": 23105.6,
+    "allMB": 22.56
+  },
+  "stages": {
+    "eris_celestial": {
+      "banner": "banners/eris_stage.webp",
+      "avatar": "avatars/eris.webp",
+      "width": 2304,
+      "height": 1296,
+      "fadeColor": "#f7f9fe"
+    }
   }
 }
